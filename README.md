@@ -53,9 +53,11 @@
 
 ## ファイル構成
 
+```
 .
 ├── sendDailyScheduleEmail.gs   # メインスクリプト
 └── appsscript.json             # Apps Script 設定ファイル
+```
 
 ---
 
